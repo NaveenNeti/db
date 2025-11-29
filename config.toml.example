@@ -1,0 +1,16 @@
+# Example configuration file for db tool
+# Place this file at $HOME/.db/config.toml
+# All fields are optional - CLI arguments will override these values
+# If a field is not specified, sensible defaults are used
+
+[postgres]
+# host = "localhost"        # default: localhost
+# port = 5432                # default: 5432
+# user = "postgres"          # default: postgres
+# password = "your_password" # can also use PGPASSWORD env var
+
+[dynamodb]
+# endpoint_url = "http://localhost:8000"  # default: http://localhost:8000
+# region = "us-east-1"                    # default: us-east-1
+# access_key = "dummy"                    # optional for local DynamoDB
+# secret_key = "dummy"                    # optional for local DynamoDB
